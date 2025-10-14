@@ -1,0 +1,24 @@
+{
+  "name": "itay-port-demo",
+  "version": "1.0.0",
+  "description": "nodejs boilerplate example",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itayalony/nodejs-boilerplate.git"
+  },
+  "author": "Itay Alony",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/itayalony/nodejs-boilerplate/issues"
+  },
+  "homepage": "https://github.com/itayalony/nodejs-boilerplate#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
